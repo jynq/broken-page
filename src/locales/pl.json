@@ -1,0 +1,101 @@
+{
+  "app": {
+    "title": "Zepsuj tę stronę",
+    "description": "Mały sklep z ceramiką, który psujesz przełącznikami, żeby poczuć, co przeszkadza klientom.",
+    "disclaimer": "Usterki są celowe, a opóźnienia symulowane."
+  },
+  "languages": { "label": "Język", "pl": "Polski", "en": "English" },
+  "mission": {
+    "goal": "Kup niebieski kubek",
+    "start": "Start",
+    "again": "Jeszcze raz",
+    "cancel": "Przerwij",
+    "time": "Czas",
+    "mistakes": "Pomyłki",
+    "wrongProduct": "To nie to. Szukasz niebieskiego kubka.",
+    "notStarted": "W koszyku. Kliknij Start, żeby zmierzyć czas."
+  },
+  "shop": {
+    "label": "Sklep z ceramiką",
+    "addToCart": "Do koszyka",
+    "addProductToCart": "Do koszyka: {{product}}",
+    "colour": "Kolor kubka",
+    "colours": { "white": "Biały", "blue": "Niebieski", "red": "Czerwony" },
+    "products": {
+      "mug": { "name": "Kubek" },
+      "bowl": { "name": "Miska", "description": "Głęboka, na zupę albo ramen." },
+      "vase": { "name": "Wazon", "description": "Na jedną gałąź, 28 cm." }
+    }
+  },
+  "panel": {
+    "title": "Zepsuj tę stronę",
+    "hint": "Włącz usterkę, a tu przeczytasz, co się stało.",
+    "breakAll": "Zepsuj wszystko",
+    "repairAll": "Napraw wszystko",
+    "copyLink": "Kopiuj link z usterkami",
+    "linkCopied": "Link skopiowany.",
+    "linkManual": "Skopiuj ten adres:"
+  },
+  "faults": {
+    "heavy-images": {
+      "title": "Ciężkie zdjęcia",
+      "explanation": "Zdjęcia ważą tyle, że sklep stoi pusty.",
+      "repair": "Zmniejszam pliki i najpierw wczytuję to, co widać."
+    },
+    "layout-shift": {
+      "title": "Skaczący układ",
+      "explanation": "Baner wskoczył nad produkty i zepchnął przycisk.",
+      "repair": "Rezerwuję miejsce, zanim cokolwiek się wczyta."
+    },
+    "pale-text": {
+      "title": "Blady tekst",
+      "explanation": "Ceny i nazwy zlewają się z tłem.",
+      "repair": "Dobieram kolory czytelne także w słońcu."
+    },
+    "no-keyboard": {
+      "title": "Bez klawiatury",
+      "explanation": "Klawisz Tab omija cały sklep.",
+      "repair": "Używam prawdziwych przycisków z widocznym obrysem."
+    },
+    "nagging-windows": {
+      "title": "Natrętne okienka",
+      "explanation": "Trzy prośby, jedna po drugiej, zasłaniają zakup.",
+      "repair": "Zostawiam jedną prośbę, w dobrym momencie."
+    }
+  },
+  "layoutShift": { "banner": "Darmowa dostawa od 200 zł. Tylko dziś!" },
+  "naggingWindows": {
+    "close": "Zamknij",
+    "newsletter": {
+      "title": "Zapisz się i zgarnij 5%!",
+      "text": "Codziennie nowy mail o glinie.",
+      "action": "Tak, chcę maile"
+    },
+    "cookies": {
+      "title": "Cenimy Twoją prywatność",
+      "text": "Dlatego prosimy o 214 zgód.",
+      "action": "Zgadzam się na wszystko"
+    },
+    "chat": {
+      "title": "Cześć, tu Asia!",
+      "text": "Widzę, że oglądasz kubki. Pomóc?",
+      "action": "Porozmawiaj"
+    }
+  },
+  "results": {
+    "firstTitle": "Kubek kupiony",
+    "comparisonTitle": "Twoje dwie próby",
+    "breakPrompt": "Teraz zepsuj stronę i kup ten sam kubek jeszcze raz.",
+    "repairPrompt": "Teraz napraw wszystko i kup ten sam kubek jeszcze raz.",
+    "comparison": "Ta sama osoba, ten sam kubek. Zmieniła się tylko strona.",
+    "clean": "Sprawna strona",
+    "broken": "Zepsuta strona",
+    "empty": "Jeszcze bez wyniku",
+    "seconds": "{{seconds}} s",
+    "mistakes": "Pomyłki: {{count}}",
+    "whatHappened": "Co się stało",
+    "howRepaired": "Jak to naprawiam",
+    "contact": "Napraw swoją stronę ze mną",
+    "backToShop": "Wróć do sklepu"
+  }
+}

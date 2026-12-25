@@ -1,0 +1,92 @@
+.street {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  max-width: 1336px;
+  min-height: 100vh;
+  margin-inline: auto;
+  padding: 20px clamp(16px, 3.5vw, 48px) 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 36px;
+  align-items: start;
+
+  main {
+    position: relative;
+    container-type: inline-size;
+  }
+}
+
+.awning {
+  --stripe: calc((100cqw + 28px) / 15);
+  position: relative;
+  z-index: 2;
+  height: calc(46px + var(--stripe) / 2);
+  margin-inline: -14px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--coral) 0 var(--stripe),
+    var(--snow) var(--stripe) calc(var(--stripe) * 2)
+  );
+  mask:
+    linear-gradient(#000 0 0) top / 100% 47px no-repeat,
+    radial-gradient(circle at 50% 0, #000 calc(var(--stripe) / 2 - 0.5px), transparent calc(var(--stripe) / 2)) 0 46px /
+      var(--stripe) calc(var(--stripe) / 2) repeat-x;
+}
+
+.glass {
+  --glass-padding: clamp(14px, 2.4vw, 32px);
+  --focus: var(--pine);
+  margin-top: -40px;
+  padding: 58px var(--glass-padding) 18px;
+  color: var(--pine);
+  background:
+    linear-gradient(105deg, transparent 62%, #ffffff2e 62% 70%, transparent 70% 73%, #ffffff2e 73% 76%, transparent 76%),
+    var(--mint);
+  border: 10px solid var(--snow);
+  border-top: 0;
+  box-shadow: 0 14px 0 var(--shadow);
+  container-type: inline-size;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 28px;
+  margin-top: 48px;
+  padding-block: 20px;
+  background: var(--pavement);
+  box-shadow: 0 0 0 100vmax var(--pavement);
+  clip-path: inset(0 -100vmax);
+
+  p {
+    max-width: 60ch;
+  }
+
+  button {
+    padding: 8px 14px;
+    background: none;
+    border-radius: 999px;
+  }
+
+  [aria-pressed='true'] {
+    font-weight: 700;
+    color: var(--pine);
+    background: var(--mint);
+  }
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+
+  .awning {
+    --stripe: calc((100cqw + 28px) / 9);
+  }
+}
