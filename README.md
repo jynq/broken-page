@@ -11,7 +11,9 @@ npm run dev
 
 `npm run lint`, `npm test` and `npm run build` run the checks.
 
-Set `VITE_CONTACT_URL` in `.env` to show the contact button next to the results.
+The contact button next to the results opens the address from `VITE_CONTACT_URL` in `.env.production`.
+
+Every push to `main` publishes the page at https://jynq.github.io/broken-page/.
 
 ## Add a fault
 
