@@ -1,0 +1,17 @@
+:where(.shop) {
+  --shop-ink: var(--pine);
+  --shop-button: var(--coral);
+  --shop-button-ink: var(--coral-ink);
+}
+
+.shop {
+  position: relative;
+  color: var(--shop-ink);
+}
+
+.notice {
+  min-height: 24px;
+  margin-top: 10px;
+  font-weight: 600;
+  color: var(--pine);
+}

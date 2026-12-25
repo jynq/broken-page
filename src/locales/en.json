@@ -1,0 +1,101 @@
+{
+  "app": {
+    "title": "Break this page",
+    "description": "A small ceramics shop you break with switches, to feel what gets in your customers' way.",
+    "disclaimer": "The faults are deliberate and the delays are simulated."
+  },
+  "languages": { "label": "Language", "pl": "Polski", "en": "English" },
+  "mission": {
+    "goal": "Buy the blue mug",
+    "start": "Start",
+    "again": "Try again",
+    "cancel": "Stop",
+    "time": "Time",
+    "mistakes": "Mistakes",
+    "wrongProduct": "Not that one. You want the blue mug.",
+    "notStarted": "In the cart. Press Start to measure your time."
+  },
+  "shop": {
+    "label": "Ceramics shop",
+    "addToCart": "Add to cart",
+    "addProductToCart": "Add to cart: {{product}}",
+    "colour": "Mug colour",
+    "colours": { "white": "White", "blue": "Blue", "red": "Red" },
+    "products": {
+      "mug": { "name": "Mug" },
+      "bowl": { "name": "Bowl", "description": "Deep, for soup or ramen." },
+      "vase": { "name": "Vase", "description": "For a single branch, 28 cm." }
+    }
+  },
+  "panel": {
+    "title": "Break this page",
+    "hint": "Turn on a fault to read what happened.",
+    "breakAll": "Break everything",
+    "repairAll": "Fix everything",
+    "copyLink": "Copy link with faults",
+    "linkCopied": "Link copied.",
+    "linkManual": "Copy this address:"
+  },
+  "faults": {
+    "heavy-images": {
+      "title": "Heavy images",
+      "explanation": "The images are so large that the shop stands empty.",
+      "repair": "I shrink the files and load what you see first."
+    },
+    "layout-shift": {
+      "title": "Jumping layout",
+      "explanation": "A banner jumped in above the products and pushed the button away.",
+      "repair": "I reserve the space before anything loads."
+    },
+    "pale-text": {
+      "title": "Pale text",
+      "explanation": "Prices and names melt into the background.",
+      "repair": "I pick colours you can read even in the sun."
+    },
+    "no-keyboard": {
+      "title": "No keyboard",
+      "explanation": "The Tab key skips the whole shop.",
+      "repair": "I use real buttons with a visible outline."
+    },
+    "nagging-windows": {
+      "title": "Nagging windows",
+      "explanation": "Three requests, one after another, cover the purchase.",
+      "repair": "I keep one request, at the right moment."
+    }
+  },
+  "layoutShift": { "banner": "Free delivery over PLN 200. Today only!" },
+  "naggingWindows": {
+    "close": "Close",
+    "newsletter": {
+      "title": "Sign up and grab 5%!",
+      "text": "A new email about clay, every day.",
+      "action": "Yes, email me"
+    },
+    "cookies": {
+      "title": "We value your privacy",
+      "text": "So we need 214 consents.",
+      "action": "Agree to everything"
+    },
+    "chat": {
+      "title": "Hi, Asia here!",
+      "text": "I see you like mugs. Need help?",
+      "action": "Chat now"
+    }
+  },
+  "results": {
+    "firstTitle": "Mug bought",
+    "comparisonTitle": "Your two attempts",
+    "breakPrompt": "Now break the page and buy the same mug again.",
+    "repairPrompt": "Now fix everything and buy the same mug again.",
+    "comparison": "Same person, same mug. Only the page changed.",
+    "clean": "Working page",
+    "broken": "Broken page",
+    "empty": "No result yet",
+    "seconds": "{{seconds}} s",
+    "mistakes": "Mistakes: {{count}}",
+    "whatHappened": "What happened",
+    "howRepaired": "How I fix it",
+    "contact": "Fix your page with me",
+    "backToShop": "Back to the shop"
+  }
+}

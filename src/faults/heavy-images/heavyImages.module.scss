@@ -1,0 +1,41 @@
+.slowImages {
+  [data-product-image] {
+    --loading-delay: 2s;
+    background: #97c6b2;
+    animation: remove-placeholder 0s calc(var(--loading-delay) + 2.6s) forwards;
+
+    svg {
+      animation: reveal-image 2.6s steps(8) var(--loading-delay) both;
+    }
+  }
+
+  li:nth-child(2) [data-product-image] {
+    --loading-delay: 2.4s;
+  }
+
+  li:nth-child(3) [data-product-image] {
+    --loading-delay: 3s;
+  }
+}
+
+@keyframes reveal-image {
+  from {
+    clip-path: inset(0 -10% 100% -10%);
+  }
+
+  to {
+    clip-path: inset(-10%);
+  }
+}
+
+@keyframes remove-placeholder {
+  to {
+    background: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slowImages [data-product-image] svg {
+    animation-timing-function: step-end;
+  }
+}

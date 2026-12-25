@@ -1,0 +1,61 @@
+.window {
+  position: absolute;
+  z-index: 3;
+  display: grid;
+  gap: 8px;
+  width: min(320px, 84%);
+  padding: 22px;
+  color: #15151a;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 18px 50px #0006;
+
+  strong {
+    padding-right: 26px;
+    font-size: 22px;
+    line-height: 1.15;
+  }
+}
+
+.newsletter {
+  inset: 90px 0 auto;
+  margin-inline: auto;
+}
+
+.cookies {
+  inset: auto 0 0;
+  width: 100%;
+}
+
+.chat {
+  right: 12px;
+  bottom: 12px;
+}
+
+.action {
+  padding: 8px 14px;
+  font-weight: 700;
+  color: #fff;
+  background: #15151a;
+  border-radius: 999px;
+}
+
+.close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  min-height: 32px;
+  padding: 0;
+  background: none;
+
+  svg {
+    width: 12px;
+    height: 12px;
+    fill: none;
+    stroke: #6b6b72;
+    stroke-width: 2;
+  }
+}
