@@ -13,7 +13,7 @@ npm run dev
 
 The contact button next to the results opens the address from `VITE_CONTACT_URL` in `.env.production`.
 
-Every push to `main` publishes the page at https://jynq.github.io/broken-page/.
+Every push to `main` publishes the page at https://broken-page.jyn.com.pl/.
 
 ## Add a fault
 
