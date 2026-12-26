@@ -114,6 +114,22 @@ describe('App', () => {
     expect(screen.getByRole('link', { name: 'Fix your page with me' })).toHaveAttribute('href', 'https://example.com/contact');
   });
 
+  it('links the logo to the author page', () => {
+    render(<App />);
+    const logo = screen.getByRole('link', { name: 'JYN, home page' });
+    expect(logo).toHaveTextContent('<JYN/>');
+    expect(logo).toHaveAttribute('href', 'https://jyn.com.pl');
+  });
+
+  it('moves focus to the shop area after leaving the results', async () => {
+    render(<App />);
+    await press('Start');
+    await buyBlueMug();
+    await press('Back to the shop');
+    expect(shop()).toBeVisible();
+    expect(screen.getByRole('main')).toHaveFocus();
+  });
+
   it('has no detectable accessibility violations when repaired', async () => {
     const { container } = render(<App />);
     const { violations } = await axe.run(container, { rules: { 'color-contrast': { enabled: false } } });

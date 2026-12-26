@@ -7,9 +7,9 @@ import styles from './Results.module.scss';
 
 const runKinds: RunKind[] = ['clean', 'broken'];
 
-export function Results() {
+export function Results({ onReturn }: { onReturn: () => void }) {
   const { t, i18n } = useTranslation();
-  const { results, returnToShop } = useMissionStore();
+  const results = useMissionStore((state) => state.results);
   const headingReference = useRef<HTMLHeadingElement>(null);
   const { clean, broken } = results;
   const longestDuration = Math.max(clean?.duration ?? 0, broken?.duration ?? 0, 1);
@@ -69,7 +69,7 @@ export function Results() {
             {t('results.contact')}
           </a>
         )}
-        <button type="button" onClick={returnToShop}>
+        <button type="button" onClick={onReturn}>
           {t('results.backToShop')}
         </button>
       </div>
